@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+.env
+.DS_Store
+
+# Keep the backup Power BI file off GitHub
+ConnectTel_Customer_Churn_Dashboard.pbix
+data/
