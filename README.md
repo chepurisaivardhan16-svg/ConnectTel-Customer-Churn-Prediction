@@ -78,7 +78,35 @@ The project includes a two-page interactive Power BI dashboard:
 Interactive slicers allow users to explore customer segments.
 
 ## Project Structure
+## Project Screenshots
 
+### Power BI Dashboard
+
+**Customer Churn Overview**
+
+![Power BI Overview](screenshots/powerbi_overview.png)
+
+**Customer Behaviour Analysis**
+
+![Power BI Behaviour](screenshots/powerbi_behaviour.png)
+
+### Streamlit Application
+
+**Customer Inputs**
+
+![Streamlit Inputs](screenshots/streamlit_inputs.png)
+
+**Additional Customer Inputs**
+
+![Additional Inputs](screenshots/streamlit_additional_inputs.png)
+
+**Churn Prediction and Retention Recommendations**
+
+![Churn Prediction](screenshots/streamlit_prediction_and_retention_recommendations.png)
+
+**SHAP Model Explanation**
+
+![SHAP Explanation](screenshots/shap_explanation.png)
 ```text
 customer_churn_prediction/
 │
